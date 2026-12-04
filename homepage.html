@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BU-COSC 107 Assignment</title>
+</head>
+
+<body id="top">
+
+    <header>
+        <h2>EDOZIE CHIMBU</h2>
+        <p>Matric Number: 26/2422</p>
+
+        <h1>BU-COSC 107 ASSIGNMENT</h1>
+    </header>
+
+    <nav>
+        <h2>Welcome</h2>
+
+        <a href="#welcome">Welcome</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#tables">HTML Tables</a> |
+        <a href="#forms">HTML Forms</a> |
+        <a href="#labels">Labels and Input Fields</a> |
+        <a href="#validation">Form Validation</a> |
+        <a href="#semantic">Semantic HTML</a> |
+        <a href="#accessible">Accessible Forms</a> |
+        <a href="#media">Images, Audio and Video</a> |
+        <a href="#registration">Football Registration</a> |
+        <a href="#members">Group Members</a> |
+        <a href="#entities">HTML Entities</a>
+    </nav>
+
+    <main>
+
+        <section id="welcome">
+            <h2>Welcome to the Second Class</h2>
+
+            <p>My paragraph</p>
+
+            <a href="about.html">Visit my about page</a>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <p>
+                I am a Computer Science student developing
+                technical and personal skills that will help
+                me in the field of technology.
+            </p>
+
+            <section>
+                <h3>Technical Skills</h3>
+
+                <ul>
+                    <li>
+                        <strong>HTML:</strong>
+                        Basic knowledge of creating and
+                        structuring web pages.
+                    </li>
+
+                    <li>
+                        <strong>Python:</strong>
+                        Beginner-level knowledge of programming
+                        and problem-solving.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Personal Skills</h3>
+
+                <ul>
+                    <li>Problem-solving</li>
+                    <li>Communication</li>
+                    <li>Teamwork</li>
+                </ul>
+            </section>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <p>
+                Below are some beginner-level projects that
+                demonstrate my interest in computer science
+                and programming.
+            </p>
+
+            <div>
+                <h3>1. Personal Portfolio Webpage</h3>
+
+                <p>
+                    A basic webpage created using HTML to
+                    demonstrate knowledge of headings,
+                    paragraphs, images and hyperlinks.
+                </p>
+
+                <p><strong>Technology Used:</strong> HTML</p>
+                <p><strong>Status:</strong> Beginner Project</p>
+            </div>
+
+            <div>
+                <h3>2. Simple Calculator</h3>
+
+                <p>
+                    A beginner Python project designed to
+                    perform basic arithmetic operations such
+                    as addition, subtraction, multiplication
+                    and division.
+                </p>
+
+                <p><strong>Technology Used:</strong> Python</p>
+                <p><strong>Status:</strong> Planned Project</p>
+            </div>
+
+            <div>
+                <h3>3. Student Grade Calculator</h3>
+
+                <p>
+                    A simple program designed to accept
+                    students' scores and calculate their
+                    corresponding grades.
+                </p>
+
+                <p><strong>Technology Used:</strong> Python</p>
+                <p><strong>Status:</strong> Planned Project</p>
+            </div>
+        </section>
+
+        <section id="tables">
+            <h2>Introduction to HTML Tables</h2>
+
+            <p>
+                HTML tables are used to arrange data in rows
+                and columns on a webpage. They help to present
+                information in an organized format.
+            </p>
+
+            <h3>Table Headings, Rows and Cells</h3>
+
+            <p>
+                The &lt;table&gt; element creates a table.
+                The &lt;tr&gt; element creates a table row.
+                The &lt;th&gt; element defines a table heading,
+                while the &lt;td&gt; element defines a table
+                data cell. The &lt;caption&gt; element gives
+                the table a title.
+            </p>
+
+            <table border="1">
+                <caption>Sample Course Table</caption>
+
+                <tr>
+                    <th>Course Code</th>
+                    <th>Course Title</th>
+                    <th>Credit Units</th>
+                </tr>
+
+                <tr>
+                    <td>COS 101</td>
+                    <td>Introduction to Computer Science</td>
+                    <td>2</td>
+                </tr>
+
+                <tr>
+                    <td>COS 107</td>
+                    <td>Computer Practical</td>
+                    <td>1</td>
+                </tr>
+
+                <tr>
+                    <td>MTH 101</td>
+                    <td>General Mathematics</td>
+                    <td>3</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="forms">
+            <h2>HTML Forms and Form Controls</h2>
+
+            <p>
+                HTML forms are used to collect information
+                from website visitors through different
+                form controls.
+            </p>
+
+            <ul>
+                <li>Text input fields</li>
+                <li>Email input fields</li>
+                <li>Radio buttons</li>
+                <li>Checkboxes</li>
+                <li>Dropdown lists</li>
+                <li>Submit buttons</li>
+            </ul>
+
+            <h3>Sample Form</h3>
+
+            <form>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname">
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <br><br>
+
+                <p>Gender:</p>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <br><br>
+
+                <p>Hobbies:</p>
+
+                <input type="checkbox" id="reading" name="hobbies" value="Reading">
+                <label for="reading">Reading</label>
+
+                <input type="checkbox" id="sports" name="hobbies" value="Sports">
+                <label for="sports">Sports</label>
+
+                <br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+        <section id="labels">
+            <h2>Labels and Input Fields</h2>
+
+            <p>
+                Labels describe the purpose of input fields
+                in an HTML form. The for attribute of a label
+                is connected to the id of its input field.
+            </p>
+
+            <form>
+                <label for="studentname">Student Name:</label>
+                <input type="text" id="studentname" name="studentname">
+
+                <br><br>
+
+                <label for="studentemail">Student Email:</label>
+                <input type="email" id="studentemail" name="studentemail">
+            </form>
+        </section>
+
+        <section id="validation">
+            <h2>Form Validation Attributes</h2>
+
+            <p>
+                HTML provides validation attributes that
+                help ensure users enter acceptable information.
+            </p>
+
+            <ul>
+                <li><strong>required:</strong> Makes a field compulsory.</li>
+                <li><strong>type:</strong> Specifies the type of information expected.</li>
+                <li><strong>minlength:</strong> Sets the minimum number of characters.</li>
+                <li><strong>min:</strong> Sets the minimum permitted value.</li>
+                <li><strong>max:</strong> Sets the maximum permitted value.</li>
+            </ul>
+
+            <h3>Example of Form Validation</h3>
+
+            <form>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" minlength="4" required>
+
+                <br><br>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="16" max="60" required>
+
+                <br><br>
+
+                <label for="useremail">Email:</label>
+                <input type="email" id="useremail" name="useremail" required>
+
+                <br><br>
+
+                <input type="submit" value="Register">
+            </form>
+        </section>
+
+        <section id="semantic">
+            <h2>Semantic HTML</h2>
+
+            <p>
+                Semantic HTML refers to the use of HTML elements
+                that clearly describe the meaning and purpose
+                of their content.
+            </p>
+
+            <ul>
+                <li><strong>&lt;header&gt;:</strong> Defines the introductory section of a webpage.</li>
+                <li><strong>&lt;nav&gt;:</strong> Contains navigation links.</li>
+                <li><strong>&lt;main&gt;:</strong> Contains the main content of a webpage.</li>
+                <li><strong>&lt;section&gt;:</strong> Groups related content.</li>
+                <li><strong>&lt;footer&gt;:</strong> Contains information at the bottom of a webpage.</li>
+            </ul>
+        </section>
+
+        <section id="accessible">
+            <h2>Accessible Forms</h2>
+
+            <p>
+                Accessible forms are designed so that different
+                users can understand and interact with them easily.
+            </p>
+
+            <form>
+                <label for="department">Select Department:</label>
+
+                <select id="department" name="department">
+                    <option value="">Choose a department</option>
+                    <option value="computer-science">Computer Science</option>
+                    <option value="information-technology">Information Technology</option>
+                    <option value="software-engineering">Software Engineering</option>
+                </select>
+            </form>
+        </section>
+
+        <section id="media">
+            <h2>Images, Audio and Video</h2>
+
+            <h3>Image</h3>
+
+            <img src="screenshot.png" alt="Orange" width="200" height="200">
+
+            <h3>My Audio</h3>
+
+            <audio controls>
+                <source src="wa.mp3" type="audio/mpeg">
+            </audio>
+
+            <h3>My Video</h3>
+
+            <video width="400px" height="300px" controls>
+                <source src="mbappe.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="registration">
+            <h2>Football Tournament Registration</h2>
+
+            <form>
+                <label for="eventname">Full Name:</label>
+                <input type="text" id="eventname" name="eventname" required>
+
+                <br><br>
+
+                <label for="eventemail">Email Address:</label>
+                <input type="email" id="eventemail" name="eventemail" required>
+
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <br><br>
+
+                <label for="teamname">Team Name:</label>
+                <input type="text" id="teamname" name="teamname" required>
+
+                <br><br>
+
+                <p>Gender:</p>
+
+                <input type="radio" id="eventmale" name="eventgender" value="Male" required>
+                <label for="eventmale">Male</label>
+
+                <input type="radio" id="eventfemale" name="eventgender" value="Female">
+                <label for="eventfemale">Female</label>
+
+                <br><br>
+
+                <label for="position">Preferred Playing Position:</label>
+
+                <select id="position" name="position" required>
+                    <option value="">Select Position</option>
+                    <option value="goalkeeper">Goalkeeper</option>
+                    <option value="defender">Defender</option>
+                    <option value="midfielder">Midfielder</option>
+                    <option value="forward">Forward</option>
+                </select>
+
+                <br><br>
+
+                <label for="category">Tournament Category:</label>
+
+                <select id="category" name="category" required>
+                    <option value="">Select Category</option>
+                    <option value="five-a-side">5-a-Side</option>
+                    <option value="eleven-a-side">11-a-Side</option>
+                </select>
+
+                <br><br>
+
+                <p>Preferred Foot:</p>
+
+                <input type="radio" id="rightfoot" name="foot" value="Right">
+                <label for="rightfoot">Right</label>
+
+                <input type="radio" id="leftfoot" name="foot" value="Left">
+                <label for="leftfoot">Left</label>
+
+                <br><br>
+
+                <input type="checkbox" id="agreement" name="agreement" required>
+                <label for="agreement">I agree to participate in the football tournament.</label>
+
+                <br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear Form">
+            </form>
+        </section>
+
+        <section id="members">
+            <h2>Group Members</h2>
+
+            <table border="1">
+                <tr>
+                    <th>S/N</th>
+                    <th>Full Name</th>
+                    <th>Matric Number</th>
+                    <th>Department</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Emida Oluwapemisire</td>
+                    <td>26/0427</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>David Uchechukwu Duru</td>
+                    <td>26/2455</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Fortune Ekwem</td>
+                    <td>26/2041</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Ebenezer Emmanuel Temiloluwa</td>
+                    <td>26/2275</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Ehizojie Isaac</td>
+                    <td>26/1688</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Emmanuel Ukedonojo Godsfavour</td>
+                    <td>26/0047</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>Edoho Francesca Acacia</td>
+                    <td>26/0293</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>Emperor Miracle Ashe</td>
+                    <td>26/1314</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>9</td>
+                    <td>Edozie Chimbuchukwu</td>
+                    <td>26/2422</td>
+                    <td>Computer Science</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="entities">
+            <h2>HTML Entities</h2>
+
+            <ul>
+                <li>Less than: &amp;lt; displays &lt;</li>
+                <li>Greater than: &amp;gt; displays &gt;</li>
+                <li>Ampersand: &amp;amp; displays &amp;</li>
+                <li>Copyright: &amp;copy; displays &copy;</li>
+                <li>Registered trademark: &amp;reg; displays &reg;</li>
+                <li>Non-breaking space: &amp;nbsp; displays a non-breaking space.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>EDOZIE CHIMBU - 26/2422</p>
+        <p>BU-COSC 107 Assignment</p>
+
+        <a href="#top">Back to Top</a>
+    </footer>
+
+</body>
+</html>
